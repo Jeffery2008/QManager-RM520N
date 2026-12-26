@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/dr-dolomite/QManager-RM520N.git",
   "branch": "development",
-  "commit": "a05c4e92488b68a1849df8081ae20b024dca1478",
-  "version": "development",
-  "synced_at": "2026-10-13"
+  "commit": "a44c3b271b66c88b2a56c7e748eb5a4a376faa54",
+  "version": "v0.1.20",
+  "synced_at": "2026-12-26"
 }
